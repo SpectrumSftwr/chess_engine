@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/juanmejia/dev/cpp/chess_engine/build",
+  "command": "/usr/bin/clang++ -g -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -o CMakeFiles/chess_engine.dir/src/main.cpp.o -c /Users/juanmejia/dev/cpp/chess_engine/src/main.cpp",
+  "file": "/Users/juanmejia/dev/cpp/chess_engine/src/main.cpp",
+  "output": "/Users/juanmejia/dev/cpp/chess_engine/build/CMakeFiles/chess_engine.dir/src/main.cpp.o"
+}
+]

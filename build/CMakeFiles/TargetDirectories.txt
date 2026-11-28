@@ -1,0 +1,3 @@
+/Users/juanmejia/dev/cpp/chess_engine/build/CMakeFiles/chess_engine.dir
+/Users/juanmejia/dev/cpp/chess_engine/build/CMakeFiles/edit_cache.dir
+/Users/juanmejia/dev/cpp/chess_engine/build/CMakeFiles/rebuild_cache.dir
